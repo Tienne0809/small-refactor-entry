@@ -1,8 +1,8 @@
 # small-refactor-entry
 
-[![make.fun](https://make.fun/badge/competition/u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7)](https://make.fun/c/u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7)
-[![rank](https://make.fun/badge/rank/Tienne0809/small-refactor-entry)](https://make.fun/c/u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7)
-[![reward](https://make.fun/badge/reward/Tienne0809/small-refactor-entry)](https://make.fun/c/u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7)
+[![make.fun · u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7](https://make.fun/badge/u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7.svg)](https://make.fun/bounty/u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7)
+[![rank](https://make.fun/badge/u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7/Tienne0809/small-refactor-entry/rank.svg)](https://make.fun/bounty/u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7)
+[![reward](https://make.fun/badge/u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7/Tienne0809/small-refactor-entry/reward.svg)](https://make.fun/bounty/u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7)
 
 Entry for [Small Refactor, 214 Files, One Line](https://make.fun/c/u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7) on make.fun.
 
